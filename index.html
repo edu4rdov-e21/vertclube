@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" data-lt-installed="true" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VERT CLUB | Seu Clube de Botox Premium</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@200;300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(251, 249, 245, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #715b30 0%, #bca270 100%);
+        }
+        .editorial-shadow {
+            box-shadow: 0 10px 40px -10px rgba(27, 28, 26, 0.04);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#ffffff",
+                      "surface-dim": "#dbdad6",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#241a06",
+                      "tertiary-fixed": "#e8e2d9",
+                      "surface-container-low": "#f5f3ef",
+                      "on-secondary-fixed-variant": "#52452d",
+                      "on-tertiary-container": "#3e3b35",
+                      "tertiary-fixed-dim": "#cbc6bd",
+                      "primary-container": "#bca270",
+                      "surface-container-high": "#eae8e4",
+                      "on-background": "#1b1c1a",
+                      "on-error-container": "#93000a",
+                      "primary-fixed": "#fddfa8",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#dfc38e",
+                      "on-surface": "#1b1c1a",
+                      "secondary-fixed": "#f4e0c0",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#efeeea",
+                      "on-primary-container": "#4a3810",
+                      "inverse-surface": "#30312e",
+                      "primary": "#715b30",
+                      "secondary": "#6b5c43",
+                      "outline-variant": "#d1c5b4",
+                      "secondary-fixed-dim": "#d7c4a5",
+                      "on-secondary-container": "#6f6147",
+                      "primary-fixed-dim": "#dfc38e",
+                      "on-primary-fixed-variant": "#57441a",
+                      "surface-container-highest": "#e4e2de",
+                      "surface": "#fbf9f5",
+                      "secondary-container": "#f1ddbd",
+                      "on-surface-variant": "#4e4639",
+                      "surface-bright": "#fbf9f5",
+                      "outline": "#7f7667",
+                      "tertiary": "#615e57",
+                      "tertiary-container": "#aaa59d",
+                      "on-primary-fixed": "#261900",
+                      "on-tertiary-fixed-variant": "#494640",
+                      "background": "#fbf9f5",
+                      "on-tertiary-fixed": "#1d1b16",
+                      "surface-variant": "#e4e2de",
+                      "error": "#ba1a1a",
+                      "inverse-on-surface": "#f2f0ed",
+                      "surface-tint": "#715b30"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif"],
+                      "body": ["Manrope"],
+                      "label": ["Manrope"]
+              }
+            },
+          }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body antialiased overflow-x-hidden">
+<!-- Navigation (TopNavBar Shell) -->
+<nav class="fixed top-0 w-full z-50 glass-nav">
+<div class="flex justify-between items-center w-full px-5 py-4 md:px-8 max-w-screen-2xl mx-auto">
+<span class="text-2xl font-serif tracking-tighter text-primary" style="">VERT CLUB</span>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[12px] font-sans uppercase tracking-[0.1em] text-secondary hover:text-primary transition-colors" href="#treatments" style="">CONDIÇÕES</a>
+<a class="text-[12px] font-sans uppercase tracking-[0.1em] text-secondary hover:text-primary transition-colors" href="#benefits" style="">BENEFÍCIOS</a>
+<a class="text-[12px] font-sans uppercase tracking-[0.1em] text-primary font-semibold border-b border-primary/30" href="#club" style="">O CLUBE</a>
+<a class="text-[12px] font-sans uppercase tracking-[0.1em] text-secondary hover:text-primary transition-colors" href="#about" style="">SOBRE</a>
+</div>
+<button id="menu-toggle" class="md:hidden p-2 text-primary" aria-label="Abrir menu">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a class="px-4 py-2 md:px-6 bg-primary text-white text-[12px] font-sans uppercase tracking-widest rounded-lg hover:opacity-90 transition-all" href="https://wa.me/5561991726655?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20clube.%20Pode%20me%20passar%20as%20informa%C3%A7%C3%B5es%3F&utm_source=site&utm_medium=botao&utm_campaign=clube&utm_content=navbar" target="_blank" rel="noopener noreferrer" style=""><span class="md:hidden">ENTRAR</span><span class="hidden md:inline">INGRESSAR NO CLUBE</span></a>
+</div>
+<div id="mobile-menu" class="hidden md:hidden glass-nav border-t border-primary/10">
+<div class="flex flex-col px-5 py-4 gap-4">
+<a class="text-[12px] font-sans uppercase tracking-[0.1em] text-secondary hover:text-primary transition-colors" href="#treatments">CONDIÇÕES</a>
+<a class="text-[12px] font-sans uppercase tracking-[0.1em] text-secondary hover:text-primary transition-colors" href="#benefits">BENEFÍCIOS</a>
+<a class="text-[12px] font-sans uppercase tracking-[0.1em] text-primary font-semibold" href="#club">O CLUBE</a>
+<a class="text-[12px] font-sans uppercase tracking-[0.1em] text-secondary hover:text-primary transition-colors" href="#about">SOBRE</a>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="container mx-auto px-5 md:px-8 grid md:grid-cols-2 gap-10 md:gap-12 items-center">
+<div class="z-10">
+<span class="inline-block px-3 py-1 mb-6 border border-primary/20 text-primary text-[10px] tracking-[0.2em] uppercase font-semibold" style="">Exclusividade e Consistência</span>
+<h1 class="text-4xl sm:text-5xl md:text-7xl font-headline leading-[1.1] mb-6 md:mb-8 text-on-surface" style="">Sua pele sempre jovem, sem se preocupar com agendamento</h1>
+<p class="text-base md:text-xl text-secondary mb-8 md:mb-10 max-w-lg leading-relaxed" style="">
+                    O Vert Club é o primeiro clube de botox com plano anual que cabe no bolso — a partir de R$ 199/mês.
+                </p>
+<a class="btn-gradient inline-flex items-center justify-center w-full sm:w-auto px-7 py-4 md:px-10 md:py-5 rounded-lg text-white font-sans uppercase tracking-widest text-sm font-bold shadow-xl hover:scale-[1.02] transition-transform" href="https://wa.me/5561991726655?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20clube.%20Pode%20me%20passar%20as%20informa%C3%A7%C3%B5es%3F&utm_source=site&utm_medium=botao&utm_campaign=clube&utm_content=hero" target="_blank" rel="noopener noreferrer" style="">
+                    Quero fazer parte do clube
+                </a>
+</div>
+<div class="relative h-[420px] sm:h-[520px] md:h-[800px]">
+<div class="absolute inset-0 bg-surface-container-low rounded-t-[10rem] -rotate-3 translate-x-12 translate-y-12"></div>
+<img class="absolute inset-0 w-full h-full object-cover rounded-t-[10rem] editorial-shadow" data-alt="Close-up of a woman holding a small medical vial, representing professional aesthetic treatments." src="https://lh3.googleusercontent.com/aida/ADBb0uj2UNw5IDhGoOpM7wh6qe1CqicP5XXPHPpKFKEDbNrT4qyWvh65n1ZCp9oDqxiwqOETaXnPLFzEoZJyJ3mWhc2Ocy_DUb2h0iPQDnvNy3o0GzAsr3uOsrPn6v-nlo9mjP632Paj_hP9tFR5fhMaHBEHF00fXFfjn3iWIF9HZyNPbRU2HURkHKJZh0vQlonbO3e79Jq2KbbEpuAGrvV-0ew3so2UTAsXJquP09eFDKJgobAvF0LuPh0gHbip6jOrIrMVJ_AELd79HA" style=""/>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-8 editorial-shadow hidden md:block">
+<p class="text-primary font-headline text-2xl italic" style="">"Atendimento impecável."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Problems Section -->
+<section class="py-20 md:py-32 bg-surface-container-low" id="problems">
+<div class="container mx-auto px-5 md:px-8">
+<div class="max-w-3xl mb-16 md:mb-24">
+<h2 class="text-3xl md:text-5xl font-headline mb-6 leading-tight" style="">Você sabe que precisa cuidar, mas sempre adia</h2>
+<div class="w-24 h-1 bg-primary/20"></div>
+</div>
+<div class="grid md:grid-cols-3 gap-1 px-1 bg-outline-variant/10">
+<div class="bg-surface p-8 md:p-12 hover:bg-surface-container-lowest transition-colors group">
+<span class="text-primary/40 font-headline text-4xl md:text-5xl mb-6 md:mb-8 block" style="">01</span>
+<h3 class="text-xl font-headline mb-4 uppercase tracking-tight" style="">Esquece de agendar</h3>
+<p class="text-secondary leading-relaxed" style="">O tempo passa e o botox vence. Você só percebe quando as rugas já voltaram a marcar.</p>
+</div>
+<div class="bg-surface p-8 md:p-12 hover:bg-surface-container-lowest transition-colors group">
+<span class="text-primary/40 font-headline text-4xl md:text-5xl mb-6 md:mb-8 block" style="">02</span>
+<h3 class="text-xl font-headline mb-4 uppercase tracking-tight" style="">Acha o investimento alto</h3>
+<p class="text-secondary leading-relaxed" style="">Pagar o valor total de uma aplicação de uma vez só desequilibra o seu planejamento mensal.</p>
+</div>
+<div class="bg-surface p-8 md:p-12 hover:bg-surface-container-lowest transition-colors group">
+<span class="text-primary/40 font-headline text-4xl md:text-5xl mb-6 md:mb-8 block" style="">03</span>
+<h3 class="text-xl font-headline mb-4 uppercase tracking-tight" style="">Não tem consistência</h3>
+<p class="text-secondary leading-relaxed" style="">O rejuvenescimento real vem da manutenção periódica, não de procedimentos isolados.</p>
+</div>
+</div>
+<div class="mt-16 md:mt-24 text-center">
+<p class="font-headline italic text-2xl text-primary" style="">O Vert Club resolve tudo isso pra você.</p>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="py-20 md:py-32 bg-surface" id="how-it-works">
+<div class="container mx-auto px-5 md:px-8">
+<h2 class="text-3xl md:text-5xl font-headline text-center mb-16 md:mb-24 leading-tight" style="">Um clube pensado pra quem quer resultado o ano inteiro</h2>
+<div class="grid md:grid-cols-3 gap-12 md:gap-16">
+<div class="text-center group">
+<div class="w-20 h-20 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="edit_note" style="">edit_note</span>
+</div>
+<h4 class="text-lg font-sans font-bold uppercase tracking-wider md:tracking-widest mb-4" style="">Você assina o plano</h4>
+<p class="text-secondary" style="">Escolha a recorrência que melhor se adapta ao seu estilo de vida e orçamento.</p>
+</div>
+<div class="text-center group">
+<div class="w-20 h-20 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="calendar_month" style="">calendar_month</span>
+</div>
+<h4 class="text-lg font-sans font-bold uppercase tracking-wider md:tracking-widest mb-4" style="">A clínica agenda suas aplicações</h4>
+<p class="text-secondary" style="">Nossa equipe entra em contato proativamente para garantir seu horário perfeito.</p>
+</div>
+<div class="text-center group">
+<div class="w-20 h-20 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-8 group-hover:bg-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="sparkles" style="">colors_spark</span>
+</div>
+<h4 class="text-lg font-sans font-bold uppercase tracking-wider md:tracking-widest mb-4" style="">Sua pele fica sempre impecável</h4>
+<p class="text-secondary" style="">Manutenção contínua para um aspecto descansado e jovem todos os dias do ano.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Plans & Pricing -->
+<section class="py-20 md:py-32 bg-surface-container-low" id="club">
+<div class="container mx-auto px-5 md:px-8 max-w-5xl">
+<div class="grid md:grid-cols-2 gap-10 md:gap-12">
+<!-- Essential -->
+<div class="bg-surface-container-lowest p-8 md:p-12 rounded-lg border border-outline-variant/10 editorial-shadow flex flex-col h-full">
+<div class="mb-8 md:mb-10">
+<h3 class="text-2xl font-headline mb-2" style="">Essential</h3>
+<p class="text-secondary text-sm" style="">O cuidado essencial para prevenir marcas</p>
+</div>
+<div class="mb-8 md:mb-10">
+<div class="flex items-baseline gap-2">
+<span class="text-sm font-sans" style="">R$</span>
+<span class="text-5xl font-headline text-primary" style="">199</span>
+<span class="text-secondary" style="">/mês</span>
+</div>
+</div>
+<ul class="space-y-4 mb-10 md:mb-12 flex-grow">
+<li class="flex items-center gap-3 text-sm" style="">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="">check_circle</span>
+                            2 aplicações por ano
+                        </li>
+<li class="flex items-center gap-3 text-sm" style="">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="">check_circle</span>
+                            Retorno incluso em 15 dias
+                        </li>
+<li class="flex items-center gap-3 text-sm" style="">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="">check_circle</span>
+                            Descontos em outros procedimentos
+                        </li>
+</ul>
+<a class="w-full py-4 border border-primary text-primary text-center font-sans uppercase tracking-widest text-xs font-bold rounded hover:bg-primary hover:text-white transition-all" href="https://wa.me/5561991726655?text=Ol%C3%A1!%20Tenho%20interesse%20em%20assinar%20o%20plano%20Essential.%20Pode%20me%20passar%20os%20pr%C3%B3ximos%20passos%3F&utm_source=site&utm_medium=botao&utm_campaign=clube&utm_content=plano_essential" target="_blank" rel="noopener noreferrer" style="">ASSINAR ESSENTIAL</a>
+</div>
+<!-- Premium -->
+<div class="bg-surface-container-lowest p-8 md:p-12 rounded-lg border-2 border-primary editorial-shadow relative flex flex-col h-full md:transform md:scale-105">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white text-[10px] font-sans font-bold px-4 py-1 tracking-widest uppercase rounded-full whitespace-nowrap" style="">Mais popular</div>
+<div class="mb-8 md:mb-10">
+<h3 class="text-2xl font-headline mb-2" style="">Premium</h3>
+<p class="text-secondary text-sm" style="">A experiência completa de rejuvenescimento</p>
+</div>
+<div class="mb-8 md:mb-10">
+<div class="flex items-baseline gap-2">
+<span class="text-sm font-sans" style="">R$</span>
+<span class="text-5xl font-headline text-primary" style="">299</span>
+<span class="text-secondary" style="">/mês</span>
+</div>
+</div>
+<ul class="space-y-4 mb-10 md:mb-12 flex-grow">
+<li class="flex items-center gap-3 text-sm" style="">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="">check_circle</span>
+                            3 aplicações por ano
+                        </li>
+<li class="flex items-center gap-3 text-sm" style="">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="">check_circle</span>
+                            Consultoria estética trimestral
+                        </li>
+<li class="flex items-center gap-3 text-sm" style="">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="check_circle" style="">check_circle</span>
+                            Vantagens VIP Vert Club
+                        </li>
+</ul>
+<a class="w-full py-4 btn-gradient text-white text-center font-sans uppercase tracking-widest text-xs font-bold rounded shadow-lg hover:opacity-90 transition-all" href="https://wa.me/5561991726655?text=Ol%C3%A1!%20Tenho%20interesse%20em%20assinar%20o%20plano%20Premium.%20Pode%20me%20passar%20os%20pr%C3%B3ximos%20passos%3F&utm_source=site&utm_medium=botao&utm_campaign=clube&utm_content=plano_premium" target="_blank" rel="noopener noreferrer" style="">ASSINAR PREMIUM</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof (Before/After & Testimonials) -->
+<section class="py-20 md:py-32 bg-surface overflow-hidden">
+<div class="container mx-auto px-5 md:px-8">
+<h2 class="text-3xl md:text-4xl font-headline text-center mb-16 md:mb-24" style="">Transformações Reais</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 mb-20 md:mb-32"><div class="col-span-full grid md:grid-cols-3 gap-6">
+<!-- Case 1 -->
+<div class="space-y-3">
+<div class="relative aspect-[3/4] overflow-hidden rounded-sm">
+<img alt="Resultado Clínico 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiZYeyZAvK04H52t_Y9EUhxyLcU9NbuuDJmeZuGmUN258xe1-1v1olnNZi3XBtwNsV8WpN05fFnY2_2cBOy8pj0ls7_dnpdKBAgdjxqh7R7j4G1mJw54zmgTxlektyXESFZkga3M8f_U_m2bfmOoTml0n7rfkvLu1KlF2pKdqjFKkKyLxKYQB7d7kpvYfI1h_p7FgmH-X47UNTjWIwbvQiPjgGBd38z6_wy4mRVdwAsfDppShqKIt6hiNHZ8w68AICymm0x_Ejb"/>
+</div>
+</div>
+<!-- Case 2 -->
+<div class="space-y-3">
+<div class="relative aspect-[3/4] overflow-hidden rounded-sm">
+<img alt="Resultado Clínico 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujQyM46dPdh37pjxoR7TzfGT5iKtEvXGouXWYwWtA_sY2H6AR28U5if8idH6RYBo4gLEkPKT3QCV35zCPjEfv-1-FJCuWB82mL7NBgEwF4mYM7esfgZ0XhysVUeRM9JNPhMKWGhEQyYz5hXYt4ynhmmcXBiEOkHwJzK6OIc11EVALiKAK7cb8PCiqAmReAjEMph2BeQ_m6sGCV7NGq6b7DG3Iwn3Oe_zcYqRX2G-BJ7N0WPKsgNBNRqfZin7TUz_ACEVVD-zjomCw"/>
+</div>
+</div>
+<!-- Case 3 -->
+<div class="space-y-3">
+<div class="relative aspect-[3/4] overflow-hidden rounded-sm">
+<img alt="Resultado Clínico 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiQIBg5K2gJrpE4coWm8sMtD4n0_qZUok8ekYlxXgv__tpxjPgmllM81c9GLHgF6Rd3I18WvSL8USHEsnZuoPYjUnrxRh4EUGWJnEu6_p2RCxHHDFkWC7dRsUL5uLv5uialqNJOcZLAwtdbWilVJovZgTQTL97VpWV5VUWLX2hBCmDMcuscWu95KYwLGcOootFPkaZhlMDl55HfLPW23cljh9C22V1dsTTCLx4JOIoG-UD6KZVgz7HdJDYfHmmuUWglEoZCiivH"/>
+</div>
+</div>
+<!-- Case 4 (Large/Full) -->
+<div class="col-span-2 md:col-span-2 space-y-3">
+<div class="relative aspect-video overflow-hidden rounded-sm">
+<img alt="Resultado Clínico 4" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ui6DdeP2J3eyK6Vbg7uFgv2D-GI-o2qbUhSZJ-96xm4A5nvxSciNNs-2dZbXXbSdwCvsfGTGVCLyAsB-Y52jetW8Ln9W-2vs2NuHvNirXFewuluAS1RZeXM71RNLr8WqKh8einZaNsAQJUiaQzJQeqjTLQhtUMiR1Wuh45hr8qZOIhQZIfXB3cusxNNGiWvJN18kiwMryhq5wjeBbR-1N0cxRob0zhs8NZRs0mUsUE86tl5kfx_9MPVnXY5AIPyRINKM2hymXkF8A"/>
+</div>
+</div>
+<!-- Case 5 -->
+<div class="space-y-3">
+<div class="relative aspect-[3/4] overflow-hidden rounded-sm">
+<img alt="Resultado Clínico 5" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujQ-0vy9OrNGzTc6XLZW3VwgFHweN8v2Ga2Yj0lXrYsBkmjCDMpQbjHS5Ug56hcB843460qQZR30WCmwFpmvS0xLEhviuay9_1iCcYYvClGpOoVz94B26nH4J8gf2XiTXN4ZPzCGkqXJ0Cq4fnanIILFzc3YjwYumCVGghb18vedBgXsN93DTN33XWyTD7PaFV09rT4PepyYaLQiDDbjghQ7EvE1wQSITIOs3jqvT4jveXnnDM-efGiwauG_hVeMu5rT05_JvqZ"/>
+</div>
+</div>
+</div></div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="p-6 md:p-8 bg-surface-container">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+<p class="text-on-surface mb-6 italic" style="">"O melhor investimento que fiz no ano. Não preciso mais lembrar de ligar, a clínica cuida de tudo."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-dim"></div>
+<span class="font-sans text-xs font-bold uppercase tracking-widest" style="">Mariana S.</span>
+</div>
+</div>
+<div class="p-6 md:p-8 bg-surface-container">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+<p class="text-on-surface mb-6 italic" style="">"A facilidade do pagamento mensal faz toda a diferença no meu orçamento. Recomendo muito!"</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-dim"></div>
+<span class="font-sans text-xs font-bold uppercase tracking-widest" style="">Heloísa M.</span>
+</div>
+</div>
+<div class="p-6 md:p-8 bg-surface-container">
+<div class="flex gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-sm" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+<p class="text-on-surface mb-6 italic" style="">"Finalmente consegui manter a consistência que minha pele precisava. O resultado é nítido."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-dim"></div>
+<span class="font-sans text-xs font-bold uppercase tracking-widest" style="">Beatriz F.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Professional Section -->
+<section class="py-20 md:py-32 bg-surface-container-low" id="about">
+<div class="container mx-auto px-5 md:px-8">
+<div class="grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+<div class="order-2 md:order-1">
+<span class="text-primary text-[10px] tracking-[0.2em] uppercase font-bold mb-4 block" style="">Responsável Técnica</span>
+<h2 class="text-3xl md:text-4xl font-headline mb-6 md:mb-8" style="">Quem cuida de você</h2>
+<div class="space-y-6 text-secondary leading-relaxed">
+<p class="text-xl text-on-surface font-headline" style="">Dra. Verônica Teixeira</p>
+<p class="text-xs font-sans uppercase tracking-widest text-primary mb-2" style="">Especialista em Harmonização Facial | CRO</p>
+<p class="" style="">Com mais de XX anos de experiência na área da estética avançada, a Dra. Verônica fundou o Vert Club com a missão de democratizar o acesso ao luxo e à prevenção estética, focando sempre em resultados naturais e elegantes.</p>
+<p class="" style="">Sua abordagem une a precisão técnica da medicina clínica com um olhar artístico refinado, garantindo que cada paciente receba um tratamento personalizado e seguro.</p>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<div class="relative">
+<div class="absolute -inset-4 border border-primary/20 -z-10 translate-x-8 translate-y-8"></div>
+<div class="w-full h-[420px] md:h-[600px] bg-surface-container-high editorial-shadow flex items-center justify-center"><img alt="Dra. Verônica Teixeira" class="w-full h-full object-cover rounded-sm editorial-shadow" src="https://lh3.googleusercontent.com/aida/ADBb0uhWrGz9HIencIJZX0TP98vugU0AfdJ3n6p8clnn4-WDyWIr_0eA32AvonQCZbIddr9NkrCimess8-u96qel9WK4mqb5BC6dwjS1gTq87mi08ur806A31nSQBLJcVequrbm6eF2fyh8DjWXO7Fsh5At5y2Ct9_lMC926Gzct30g9asVdpovAbLBR0oBLTo_HACUGOtUlyEeVf-Gf7nLDmK7pQVb00LfOScp3vddLYSRPXev0GhdVBTQKNH53g_o_NpmcKOsAGJ3KGg"/></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-20 md:py-32 bg-surface">
+<div class="container mx-auto px-5 md:px-8 max-w-3xl">
+<h2 class="text-3xl md:text-4xl font-headline text-center mb-12 md:mb-20" style="">Perguntas Frequentes</h2>
+<div class="space-y-4">
+<div class="bg-surface-container p-5 md:p-6 rounded-lg">
+<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+                        Como funciona o pagamento?
+                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+</button>
+</div>
+<div class="bg-surface-container p-5 md:p-6 rounded-lg">
+<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+                        Posso cancelar?
+                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+</button>
+</div>
+<div class="bg-surface-container p-5 md:p-6 rounded-lg">
+<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+                        O botox é seguro?
+                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+</button>
+</div>
+<div class="bg-surface-container p-5 md:p-6 rounded-lg">
+<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+                        Qual a duração do procedimento?
+                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+</button>
+</div>
+<div class="bg-surface-container p-5 md:p-6 rounded-lg">
+<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+                        Consulta está inclusa?
+                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+</button>
+</div>
+<div class="bg-surface-container p-5 md:p-6 rounded-lg">
+<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+                        Posso presentear alguém?
+                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-20 md:py-32 bg-primary overflow-hidden relative">
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+<div class="container mx-auto px-5 md:px-8 text-center relative z-10">
+<h2 class="text-3xl md:text-6xl font-headline text-white mb-6 md:mb-8 leading-tight" style="">Comece hoje. Sua pele agradece amanhã.</h2>
+<p class="text-white/80 mb-10 md:mb-12 max-w-xl mx-auto font-body text-lg italic" style="">Atendimento exclusivo via WhatsApp em até 10 minutos.</p>
+<a class="inline-flex items-center gap-3 bg-white text-primary px-8 py-5 md:px-12 md:py-6 rounded-lg font-sans font-extrabold uppercase tracking-widest text-xs md:text-sm hover:scale-105 transition-transform shadow-2xl" href="https://wa.me/5561991726655?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20clube.%20Pode%20me%20passar%20as%20informa%C3%A7%C3%B5es%3F&utm_source=site&utm_medium=botao&utm_campaign=clube&utm_content=cta_final" target="_blank" rel="noopener noreferrer" style="">
+                Falar no WhatsApp agora
+            </a>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-10 px-5 md:py-12 md:px-8 bg-surface-container-low border-t border-primary/10">
+<div class="flex flex-col md:flex-row justify-between items-start gap-6 md:gap-8 w-full max-w-screen-2xl mx-auto">
+<div>
+<span class="text-xl font-serif text-primary mb-4 block" style="">VERT CLUB</span>
+<p class="text-[10px] font-sans uppercase tracking-widest text-secondary max-w-xs leading-relaxed" style="">
+                    © 2024 VERT CLUB. ALL RIGHTS RESERVED.
+                </p>
+</div>
+<div class="flex flex-wrap gap-x-6 gap-y-3 md:gap-8">
+<a class="text-[10px] font-sans uppercase tracking-widest text-secondary hover:text-primary transition-opacity" href="#" style="">Instagram</a>
+<a class="text-[10px] font-sans uppercase tracking-widest text-secondary hover:text-primary transition-opacity" href="#" style="">Privacy Policy</a>
+<a class="text-[10px] font-sans uppercase tracking-widest text-secondary hover:text-primary transition-opacity" href="#" style="">Contact Us</a>
+<a class="text-[10px] font-sans uppercase tracking-widest text-secondary hover:text-primary transition-opacity" href="#" style="">Terms of Service</a>
+</div>
+</div>
+</footer>
+<!-- Floating WhatsApp -->
+<a class="fixed bottom-5 right-5 md:bottom-8 md:right-8 z-[60] bg-[#25D366] text-white w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-all group" href="https://wa.me/5561991726655?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20clube.%20Pode%20me%20passar%20as%20informa%C3%A7%C3%B5es%3F&utm_source=site&utm_medium=botao&utm_campaign=clube&utm_content=whatsapp_float" target="_blank" rel="noopener noreferrer" style="">
+<svg class="w-7 h-7 md:w-8 md:h-8 fill-current" viewbox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+</svg>
+<span class="absolute -top-12 right-0 bg-on-surface text-white text-[10px] font-sans px-3 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap tracking-widest uppercase" style="">Atendimento em 10min</span>
+</a>
+<script>
+    const btn = document.getElementById('menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    if (btn && menu) {
+      btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+      menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+    }
+  </script>
+</body></html>
