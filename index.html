@@ -23,20 +23,17 @@
             box-shadow: 0 10px 40px -10px rgba(27, 28, 26, 0.04);
         }
         @keyframes marquee {
-          from { transform: translateX(0); }
-          to { transform: translateX(-50%); }
+          from { transform: translate3d(0, 0, 0); }
+          to { transform: translate3d(-50%, 0, 0); }
         }
         .marquee-track {
           animation: marquee 40s linear infinite;
           will-change: transform;
-        }
-        .marquee-track:hover,
-        .marquee-track:active {
-          animation-play-state: paused;
+          touch-action: pan-y;
         }
         .marquee-fade {
-          -webkit-mask-image: linear-gradient(to right, transparent 0, black 6%, black 94%, transparent 100%);
-          mask-image: linear-gradient(to right, transparent 0, black 6%, black 94%, transparent 100%);
+          -webkit-mask-image: linear-gradient(to right, transparent 0, black 4%, black 96%, transparent 100%);
+          mask-image: linear-gradient(to right, transparent 0, black 4%, black 96%, transparent 100%);
         }
         @media (prefers-reduced-motion: reduce) {
           .marquee-track { animation: none; }
@@ -288,55 +285,55 @@
 <div class="container mx-auto px-5 md:px-8">
 <h2 class="text-3xl md:text-4xl font-headline text-center mb-16 md:mb-24" style="">Transformações Reais</h2>
 <div class="overflow-hidden mb-20 md:mb-32 marquee-fade">
-<div class="marquee-track flex gap-4 md:gap-6 w-max">
+<div class="marquee-track flex gap-3 md:gap-6 w-max">
 <!-- GRUPO 1: 5 cases originais -->
-<div class="shrink-0 w-[240px] md:w-[320px]">
+<div class="shrink-0 w-[200px] md:w-[320px]">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="Resultado Clínico 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiZYeyZAvK04H52t_Y9EUhxyLcU9NbuuDJmeZuGmUN258xe1-1v1olnNZi3XBtwNsV8WpN05fFnY2_2cBOy8pj0ls7_dnpdKBAgdjxqh7R7j4G1mJw54zmgTxlektyXESFZkga3M8f_U_m2bfmOoTml0n7rfkvLu1KlF2pKdqjFKkKyLxKYQB7d7kpvYfI1h_p7FgmH-X47UNTjWIwbvQiPjgGBd38z6_wy4mRVdwAsfDppShqKIt6hiNHZ8w68AICymm0x_Ejb"/>
 </div>
 </div>
-<div class="shrink-0 w-[240px] md:w-[320px]">
+<div class="shrink-0 w-[200px] md:w-[320px]">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="Resultado Clínico 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujQyM46dPdh37pjxoR7TzfGT5iKtEvXGouXWYwWtA_sY2H6AR28U5if8idH6RYBo4gLEkPKT3QCV35zCPjEfv-1-FJCuWB82mL7NBgEwF4mYM7esfgZ0XhysVUeRM9JNPhMKWGhEQyYz5hXYt4ynhmmcXBiEOkHwJzK6OIc11EVALiKAK7cb8PCiqAmReAjEMph2BeQ_m6sGCV7NGq6b7DG3Iwn3Oe_zcYqRX2G-BJ7N0WPKsgNBNRqfZin7TUz_ACEVVD-zjomCw"/>
 </div>
 </div>
-<div class="shrink-0 w-[240px] md:w-[320px]">
+<div class="shrink-0 w-[200px] md:w-[320px]">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="Resultado Clínico 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiQIBg5K2gJrpE4coWm8sMtD4n0_qZUok8ekYlxXgv__tpxjPgmllM81c9GLHgF6Rd3I18WvSL8USHEsnZuoPYjUnrxRh4EUGWJnEu6_p2RCxHHDFkWC7dRsUL5uLv5uialqNJOcZLAwtdbWilVJovZgTQTL97VpWV5VUWLX2hBCmDMcuscWu95KYwLGcOootFPkaZhlMDl55HfLPW23cljh9C22V1dsTTCLx4JOIoG-UD6KZVgz7HdJDYfHmmuUWglEoZCiivH"/>
 </div>
 </div>
-<div class="shrink-0 w-[240px] md:w-[320px]">
+<div class="shrink-0 w-[200px] md:w-[320px]">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="Resultado Clínico 4" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ui6DdeP2J3eyK6Vbg7uFgv2D-GI-o2qbUhSZJ-96xm4A5nvxSciNNs-2dZbXXbSdwCvsfGTGVCLyAsB-Y52jetW8Ln9W-2vs2NuHvNirXFewuluAS1RZeXM71RNLr8WqKh8einZaNsAQJUiaQzJQeqjTLQhtUMiR1Wuh45hr8qZOIhQZIfXB3cusxNNGiWvJN18kiwMryhq5wjeBbR-1N0cxRob0zhs8NZRs0mUsUE86tl5kfx_9MPVnXY5AIPyRINKM2hymXkF8A"/>
 </div>
 </div>
-<div class="shrink-0 w-[240px] md:w-[320px]">
+<div class="shrink-0 w-[200px] md:w-[320px]">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="Resultado Clínico 5" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujQ-0vy9OrNGzTc6XLZW3VwgFHweN8v2Ga2Yj0lXrYsBkmjCDMpQbjHS5Ug56hcB843460qQZR30WCmwFpmvS0xLEhviuay9_1iCcYYvClGpOoVz94B26nH4J8gf2XiTXN4ZPzCGkqXJ0Cq4fnanIILFzc3YjwYumCVGghb18vedBgXsN93DTN33XWyTD7PaFV09rT4PepyYaLQiDDbjghQ7EvE1wQSITIOs3jqvT4jveXnnDM-efGiwauG_hVeMu5rT05_JvqZ"/>
 </div>
 </div>
 <!-- GRUPO 2: duplicata para loop seamless -->
-<div class="shrink-0 w-[240px] md:w-[320px]" aria-hidden="true">
+<div class="shrink-0 w-[200px] md:w-[320px]" aria-hidden="true">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiZYeyZAvK04H52t_Y9EUhxyLcU9NbuuDJmeZuGmUN258xe1-1v1olnNZi3XBtwNsV8WpN05fFnY2_2cBOy8pj0ls7_dnpdKBAgdjxqh7R7j4G1mJw54zmgTxlektyXESFZkga3M8f_U_m2bfmOoTml0n7rfkvLu1KlF2pKdqjFKkKyLxKYQB7d7kpvYfI1h_p7FgmH-X47UNTjWIwbvQiPjgGBd38z6_wy4mRVdwAsfDppShqKIt6hiNHZ8w68AICymm0x_Ejb"/>
 </div>
 </div>
-<div class="shrink-0 w-[240px] md:w-[320px]" aria-hidden="true">
+<div class="shrink-0 w-[200px] md:w-[320px]" aria-hidden="true">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujQyM46dPdh37pjxoR7TzfGT5iKtEvXGouXWYwWtA_sY2H6AR28U5if8idH6RYBo4gLEkPKT3QCV35zCPjEfv-1-FJCuWB82mL7NBgEwF4mYM7esfgZ0XhysVUeRM9JNPhMKWGhEQyYz5hXYt4ynhmmcXBiEOkHwJzK6OIc11EVALiKAK7cb8PCiqAmReAjEMph2BeQ_m6sGCV7NGq6b7DG3Iwn3Oe_zcYqRX2G-BJ7N0WPKsgNBNRqfZin7TUz_ACEVVD-zjomCw"/>
 </div>
 </div>
-<div class="shrink-0 w-[240px] md:w-[320px]" aria-hidden="true">
+<div class="shrink-0 w-[200px] md:w-[320px]" aria-hidden="true">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiQIBg5K2gJrpE4coWm8sMtD4n0_qZUok8ekYlxXgv__tpxjPgmllM81c9GLHgF6Rd3I18WvSL8USHEsnZuoPYjUnrxRh4EUGWJnEu6_p2RCxHHDFkWC7dRsUL5uLv5uialqNJOcZLAwtdbWilVJovZgTQTL97VpWV5VUWLX2hBCmDMcuscWu95KYwLGcOootFPkaZhlMDl55HfLPW23cljh9C22V1dsTTCLx4JOIoG-UD6KZVgz7HdJDYfHmmuUWglEoZCiivH"/>
 </div>
 </div>
-<div class="shrink-0 w-[240px] md:w-[320px]" aria-hidden="true">
+<div class="shrink-0 w-[200px] md:w-[320px]" aria-hidden="true">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ui6DdeP2J3eyK6Vbg7uFgv2D-GI-o2qbUhSZJ-96xm4A5nvxSciNNs-2dZbXXbSdwCvsfGTGVCLyAsB-Y52jetW8Ln9W-2vs2NuHvNirXFewuluAS1RZeXM71RNLr8WqKh8einZaNsAQJUiaQzJQeqjTLQhtUMiR1Wuh45hr8qZOIhQZIfXB3cusxNNGiWvJN18kiwMryhq5wjeBbR-1N0cxRob0zhs8NZRs0mUsUE86tl5kfx_9MPVnXY5AIPyRINKM2hymXkF8A"/>
 </div>
 </div>
-<div class="shrink-0 w-[240px] md:w-[320px]" aria-hidden="true">
+<div class="shrink-0 w-[200px] md:w-[320px]" aria-hidden="true">
 <div class="relative aspect-[3/4] overflow-hidden rounded-sm">
 <img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujQ-0vy9OrNGzTc6XLZW3VwgFHweN8v2Ga2Yj0lXrYsBkmjCDMpQbjHS5Ug56hcB843460qQZR30WCmwFpmvS0xLEhviuay9_1iCcYYvClGpOoVz94B26nH4J8gf2XiTXN4ZPzCGkqXJ0Cq4fnanIILFzc3YjwYumCVGghb18vedBgXsN93DTN33XWyTD7PaFV09rT4PepyYaLQiDDbjghQ7EvE1wQSITIOs3jqvT4jveXnnDM-efGiwauG_hVeMu5rT05_JvqZ"/>
 </div>
