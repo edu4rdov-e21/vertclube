@@ -27,7 +27,7 @@
           to { transform: translate3d(-50%, 0, 0); }
         }
         .marquee-track {
-          animation: marquee 40s linear infinite;
+          animation: marquee 15.7s linear infinite;
           will-change: transform;
           touch-action: pan-y;
         }
@@ -395,8 +395,8 @@
 <h2 class="text-3xl md:text-4xl font-headline mb-6 md:mb-8" style="">Quem cuida de você</h2>
 <div class="space-y-6 text-secondary leading-relaxed">
 <p class="text-xl text-on-surface font-headline" style="">Dra. Verônica Teixeira</p>
-<p class="text-xs font-sans uppercase tracking-widest text-primary mb-2" style="">Especialista em Harmonização Facial | CRO</p>
-<p class="" style="">Com mais de XX anos de experiência na área da estética avançada, a Dra. Verônica fundou o Vert Club com a missão de democratizar o acesso ao luxo e à prevenção estética, focando sempre em resultados naturais e elegantes.</p>
+<p class="text-xs font-sans uppercase tracking-widest text-primary mb-2" style="">Especialista em Harmonização Facial · CRO-DF 14144</p>
+<p class="" style="">Com quase 10 anos de experiência em estética avançada e dupla formação em Odontologia e Enfermagem, a Dra. Verônica fundou o Vert Club com a missão de democratizar o acesso ao luxo e à prevenção estética, focando sempre em resultados naturais e elegantes.</p>
 <p class="" style="">Sua abordagem une a precisão técnica da medicina clínica com um olhar artístico refinado, garantindo que cada paciente receba um tratamento personalizado e seguro.</p>
 </div>
 </div>
@@ -415,40 +415,70 @@
 <h2 class="text-3xl md:text-4xl font-headline text-center mb-12 md:mb-20" style="">Perguntas Frequentes</h2>
 <div class="space-y-4">
 <div class="bg-surface-container p-5 md:p-6 rounded-lg">
-<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+<button class="faq-toggle flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" aria-expanded="false" style="">
                         Como funciona o pagamento?
-                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+                        <span class="material-symbols-outlined text-primary transition-transform duration-300" data-icon="add" style="">add</span>
 </button>
+<div class="faq-answer overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+<p class="pt-5 text-secondary text-sm leading-relaxed normal-case tracking-normal" style="">
+                        O Vert Club é uma assinatura mensal. Você paga R$ 199 (Essential) ou R$ 299 (Premium) por mês via cartão de crédito ou Pix recorrente, e a clínica cuida de tudo — agenda suas aplicações nos intervalos certos do ano e envia os lembretes. Você só se preocupa em comparecer.
+                    </p>
+</div>
 </div>
 <div class="bg-surface-container p-5 md:p-6 rounded-lg">
-<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+<button class="faq-toggle flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" aria-expanded="false" style="">
                         Posso cancelar?
-                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+                        <span class="material-symbols-outlined text-primary transition-transform duration-300" data-icon="add" style="">add</span>
 </button>
+<div class="faq-answer overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+<p class="pt-5 text-secondary text-sm leading-relaxed normal-case tracking-normal" style="">
+                        Sim, sem fidelidade. Você cancela a qualquer momento pelo WhatsApp e o plano se encerra ao fim do ciclo mensal vigente. As aplicações já realizadas continuam garantidas — você não perde nada do que já foi feito.
+                    </p>
+</div>
 </div>
 <div class="bg-surface-container p-5 md:p-6 rounded-lg">
-<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+<button class="faq-toggle flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" aria-expanded="false" style="">
                         O botox é seguro?
-                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+                        <span class="material-symbols-outlined text-primary transition-transform duration-300" data-icon="add" style="">add</span>
 </button>
+<div class="faq-answer overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+<p class="pt-5 text-secondary text-sm leading-relaxed normal-case tracking-normal" style="">
+                        Sim. Com mais de 30 anos de uso clínico, é um dos procedimentos estéticos mais estudados e seguros do mundo. No Vert Club, todas as aplicações são feitas pela Dra. Verônica Teixeira (CRO-DF 14144), com produtos registrados na ANVISA e em ambiente clínico controlado, seguindo protocolos rigorosos de segurança.
+                    </p>
+</div>
 </div>
 <div class="bg-surface-container p-5 md:p-6 rounded-lg">
-<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+<button class="faq-toggle flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" aria-expanded="false" style="">
                         Qual a duração do procedimento?
-                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+                        <span class="material-symbols-outlined text-primary transition-transform duration-300" data-icon="add" style="">add</span>
 </button>
+<div class="faq-answer overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+<p class="pt-5 text-secondary text-sm leading-relaxed normal-case tracking-normal" style="">
+                        A aplicação dura em média 20 a 30 minutos, incluindo avaliação e procedimento. Não há tempo de recuperação — você sai do consultório e retoma sua rotina normalmente no mesmo dia, seguindo apenas algumas orientações simples nas primeiras horas (evitar exercício intenso e calor excessivo).
+                    </p>
+</div>
 </div>
 <div class="bg-surface-container p-5 md:p-6 rounded-lg">
-<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+<button class="faq-toggle flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" aria-expanded="false" style="">
                         Consulta está inclusa?
-                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+                        <span class="material-symbols-outlined text-primary transition-transform duration-300" data-icon="add" style="">add</span>
 </button>
+<div class="faq-answer overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+<p class="pt-5 text-secondary text-sm leading-relaxed normal-case tracking-normal" style="">
+                        Sim. Em todos os planos, a avaliação inicial e o retorno em 15 dias estão inclusos sem custo adicional. No plano Premium, você ainda tem direito a uma consultoria estética trimestral com a Dra. Verônica para acompanhamento personalizado da evolução da sua pele.
+                    </p>
+</div>
 </div>
 <div class="bg-surface-container p-5 md:p-6 rounded-lg">
-<button class="flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" style="">
+<button class="faq-toggle flex justify-between items-center w-full text-left font-sans font-bold uppercase text-[11px] tracking-wider md:text-xs md:tracking-widest" aria-expanded="false" style="">
                         Posso presentear alguém?
-                        <span class="material-symbols-outlined text-primary" data-icon="add" style="">add</span>
+                        <span class="material-symbols-outlined text-primary transition-transform duration-300" data-icon="add" style="">add</span>
 </button>
+<div class="faq-answer overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+<p class="pt-5 text-secondary text-sm leading-relaxed normal-case tracking-normal" style="">
+                        Sim. Você pode presentear alguém com um plano completo ou com meses avulsos. Fale conosco pelo WhatsApp e montamos uma forma personalizada — com cartão de presente e ativação na data que você escolher.
+                    </p>
+</div>
 </div>
 </div>
 </div>
@@ -495,5 +525,23 @@
       btn.addEventListener('click', () => menu.classList.toggle('hidden'));
       menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
     }
+
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const answer = btn.nextElementSibling;
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+        if (isOpen) {
+          answer.style.maxHeight = '0px';
+          btn.setAttribute('aria-expanded', 'false');
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+          btn.setAttribute('aria-expanded', 'true');
+          icon.style.transform = 'rotate(45deg)';
+        }
+      });
+    });
   </script>
 </body></html>
